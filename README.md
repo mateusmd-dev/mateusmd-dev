@@ -4,7 +4,7 @@
 My name is **Mateus Moreira Durães**. I am a Systems Engineer since 2025.
 My focus is turning complex ideas into useful tools that you can use.
 
-For more details, check my [LinkedIn](https://www.linkedin.com/in/mateus-moreira-dur%C3%A3es-424647432/) profile.
+For more details, check my [LinkedIn](https://www.linkedin.com/in/mateusmd/) profile.
 
 ## Languages and Tools
 
